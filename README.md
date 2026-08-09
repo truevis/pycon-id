@@ -142,7 +142,25 @@ st.markdown(replace_dollar_with_fullwidth(message))
 **Say / show**
 
 - Skills package a repeatable workflow the agent can run on demand.
-- Demo prompt:
+- Create the skill once from your notes:
+
+```text
+make cursor skill called "/latex-fix" that does @4-no_latex.md
+```
+
+- **Where to put a skill** — folder named after the skill with a `SKILL.md` inside:
+
+| Type | Path | Scope |
+|------|------|-------|
+| Project | `.cursor/skills/latex-fix/SKILL.md` | This repo only; share via git |
+| Personal | `~/.cursor/skills/latex-fix/SKILL.md` | All projects on your machine |
+
+- **Project:** from the repo root, create `.cursor/skills/latex-fix/SKILL.md` and commit it.
+- **Personal:** create `~/.cursor/skills/latex-fix/SKILL.md` (`~` = user home, e.g. `%USERPROFILE%` on Windows). Do not commit personal skills into the repo.
+- Do **not** put skills in `~/.cursor/skills-cursor/` — that folder is reserved for Cursor built-ins.
+- This demo uses the **project** path: [`.cursor/skills/latex-fix/SKILL.md`](.cursor/skills/latex-fix/SKILL.md)
+
+**Demo prompt** (run the skill on one file):
 
 ```text
 /latex-fix @app2.py only

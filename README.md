@@ -53,7 +53,21 @@ npx ctx7 setup --cursor
 @Docs Streamlit how do fragments work?
 ```
 
-**Talking point:** Pair `@Docs` / Context7 with `@AGENTS.md` so answers match both current docs and your project rules.
+**When `@Docs` isn’t enough:** force a specific page into the prompt:
+
+```text
+see https://docs.streamlit.io/develop/api-reference/data/st.metric and add
+a delta indicator that shows +12% vs last week with help="Compared to last week"
+```
+
+**Pair `@Docs` with `@AGENTS.md`:**
+
+```text
+@AGENTS.md @Docs Streamlit add a chat page with st.navigation and st.chat_input.
+Keep chat input at the bottom
+```
+
+**Talking point:** Docs for the API, `AGENTS.md` for project constraints — use both in one prompt. Sometimes you still paste the exact doc URL.
 
 ---
 

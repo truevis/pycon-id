@@ -1,6 +1,6 @@
 # Cursor + Streamlit — Demo Script
 
-Talk/demo outline for the topics in [`notes/`](notes/). Follow the numbered sections in order.
+Talk/demo outline for the topics in [`notes/`](notes/). From lightning talk at PyCon Indonesia 2026
 
 ---
 

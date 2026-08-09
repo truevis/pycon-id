@@ -1,0 +1,1 @@
+https://github.com/truevis/cursor_prompts

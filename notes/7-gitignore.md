@@ -1,0 +1,1 @@
+Do not ignore .gitignore, especially for .streamlit/secrets.toml
